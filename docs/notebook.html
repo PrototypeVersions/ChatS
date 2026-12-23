@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7ef">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Research notebook · The Market Letter</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
+<script defer src="records.js"></script>
+<script defer src="notebook.js"></script>
+</head>
+<body>
+<header class="wrap"><div class="top"><a class="date" href="./"><img src="mark.svg" width="27" height="27" alt="">The Market Letter</a><nav><a href="./">← Back to the guide</a></nav></div></header>
+<main class="wrap notebook">
+  <h1>Research <em>notebook</em></h1>
+  <p class="sub">Ask ChatGPT to <strong>“Save this”</strong> after using the guide. Paste its note here, or write your own. Each new entry keeps the earlier reasoning intact.</p>
+  <noscript>Turn on JavaScript to use the notebook. You can also keep ChatGPT’s research notes in a notes app and paste them with the guide later.</noscript>
+  <div class="shelf">
+    <label for="project">Investigation</label><select id="project"><option value="">New investigation</option></select>
+    <button class="lined" id="new">+ New</button>
+  </div>
+  <section id="resume" hidden>
+    <div class="eyebrow" id="stamp"></div>
+    <h2 id="name"></h2>
+    <div id="latest"></div>
+    <details id="history"><summary>Earlier notes</summary><div id="old"></div></details>
+    <div class="continue">
+      <label for="task">Where should research go next?</label>
+      <select id="task">
+        <option value="update">Update the evidence &amp; score the test</option>
+        <option value="rival">Challenge the theory</option>
+        <option value="method">Find a better question</option>
+        <option value="connect">Connect two investigations</option>
+      </select>
+      <div id="other" hidden><label for="second">Compare with</label><select id="second"></select></div>
+      <label class="check" id="withHistory"><input type="checkbox" id="all"> Include all earlier notes</label>
+      <button class="primary" id="carry">Copy guide &amp; notes</button>
+      <p id="feedback" role="status"></p>
+      <textarea id="transfer" hidden aria-label="Full guide and selected research" readonly rows="8"></textarea>
+      <small>Paste into any ChatGPT chat. It will get the full guide and the latest note in each selected investigation. Save the next note here when you’re ready.</small>
+    </div>
+  </section>
+  <section class="desk" id="editor">
+    <h2 id="formTitle">Save a research note</h2>
+    <div id="naming"><label for="title">Name this investigation</label>
+    <input id="title" maxlength="100" placeholder="e.g. Can Costco keep raising prices?" autocomplete="off"></div>
+    <label for="note">Your note</label>
+    <textarea id="note" rows="6" placeholder="Paste the research note here. Include the theory, evidence, best objection and next test." autocomplete="off"></textarea>
+    <label for="due">Check again on <span class="muted">(optional)</span></label>
+    <input type="date" id="due">
+    <button class="primary" id="save">Save on this device</button>
+    <p id="notice" role="status"></p>
+    <small>Nothing is sent to GitHub or synced to ChatGPT. Notes live in this browser’s site storage, unencrypted. Other users of this browser and code on the same web origin could access them. Keep personal and account details out.</small>
+  </section>
+  <section class="backup">
+    <h2>Keep a copy</h2>
+    <p>Clearing site data, using private browsing or changing devices can lose your notes. Download a backup and import it in another browser to continue. Check dates appear here only. There are no automatic alerts.</p>
+    <div class="bar"><button class="lined" id="export">Download backup</button><button class="lined" id="import">Import backup</button><input id="file" type="file" accept=".json,application/json" hidden><button id="remove" hidden>Delete investigation</button></div>
+    <p id="backStatus" role="status"></p>
+  </section>
+</main>
+<footer class="wrap"><p>Research notes stay on this device until you copy or export them.</p><a href="./">The Market Letter ↗</a></footer>
+</body></html>

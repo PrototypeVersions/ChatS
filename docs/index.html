@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7ef">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Market Letter · Make sense of the stock market</title>
+<meta name="description" content="Ask ChatGPT what changed on Wall Street, why it matters and what would change the answer. Read two short investigations and check the evidence yourself.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
+<script defer src="letter.js"></script>
+<script defer src="study.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#ask">Skip to your question</a>
+<header class="wrap">
+  <div class="top"><div class="date"><img src="mark.svg" width="27" height="27" alt=""><time id="date">U.S. markets</time></div>
+    <nav><a href="notebook.html">Notebook</a><a href="#notes">Field notes</a><button id="help">How it works</button></nav>
+  </div>
+  <div class="mast">
+    <div><h1>The Market <em>Letter</em></h1><p>A field guide for asking better questions<br class="wide"> about the stock market.</p></div>
+    <img src="harbor.svg" alt="A ferry crossing New York Harbor at sunrise" width="610" height="215">
+  </div>
+  <div id="gift" hidden><span aria-hidden="true">♥</span> <b>For Mom</b> <span>I made this for all the times you wanted a better answer than “maybe.” With love, always.</span></div>
+</header>
+<main class="wrap">
+<noscript><p>Copy the <a href="brief.txt">research instructions</a> into ChatGPT and add a question. Turn on JavaScript for the interactive letter.</p></noscript>
+<section id="ask" aria-label="Bring the guide into ChatGPT">
+  <div class="desk">
+    <div class="eyebrow">Start here</div>
+    <div class="intro">
+      <div><h2>Bring the guide into your chat.</h2><p>Copy it, paste it into any ChatGPT conversation and press send. It asks for a fresh look at the stock you’re discussing. In a new chat, it asks for today’s market briefing.</p></div>
+      <div class="actions">
+        <button id="copy" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg><span>Copy full guide</span></button>
+        <div class="small-links"><button id="view" aria-controls="manual">Read guide</button><a download="The-Market-Letter.txt" href="brief.txt">Save .txt</a></div>
+      </div>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <div id="after" hidden>Return to your conversation or <a href="https://chatgpt.com/" target="_blank" rel="noreferrer noopener">open ChatGPT ↗</a>. For a new chat, paste the guide again.</div>
+    <div id="manual" hidden><label for="prompt">The text to paste into ChatGPT</label><textarea id="prompt" readonly rows="12"></textarea></div>
+    <details id="custom"><summary>Start with a specific question <span class="muted">(optional)</span></summary>
+      <div class="custom-fields">
+        <label>Subject
+          <select id="mode">
+            <option value="current">My current chat</option><option value="market">Market today</option><option value="stock">One stock</option>
+            <option value="compare">Compare</option><option value="news">In the news</option><option value="ideas">Find ideas</option>
+          </select>
+        </label>
+        <label class="check"><input id="depth" type="checkbox"> Start with a deep dive</label>
+      </div>
+      <label id="title" for="question">My question</label>
+      <textarea id="question" rows="2" aria-describedby="hint" placeholder="Optional • Add a question of your own" autocomplete="off"></textarea>
+      <small id="hint"></small><button class="primary" id="customCopy">Copy guide &amp; question</button>
+    </details>
+  </div>
+</section>
+
+<section id="next">
+  <div class="section-label"><h2>After the first answer</h2><span>Type any of these in the same chat</span></div>
+  <div class="follow">
+    <div><h3>“Challenge it”</h3><p>Check the strongest evidence against the conclusion.</p></div>
+    <div><h3>“Teach me”</h3><p>Find the key number in the original source and work through it together.</p></div>
+    <div><h3>“Save this”</h3><p>Get a research note to paste into <a href="notebook.html">your notebook</a> and pick up later.</p></div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="section-label"><h2>Field notes</h2><span>Two stories you can check yourself</span></div>
+  <article class="story">
+    <div class="chapter">01 &nbsp; / &nbsp; Inflation</div>
+    <h3>When inflation slows, do stocks rise?</h3>
+    <p>On September 13, 2022, U.S. inflation slowed from <strong>8.5% to 8.3%</strong> year over year. The S&amp;P 500 fell <strong>4.32%</strong>. One clue was missing from the headline. Economists had expected an even bigger slowdown, to <strong>8.1%</strong>.</p>
+    <div class="sources"><a href="https://www.bls.gov/news.release/archives/cpi_09132022.htm">Inflation report</a> · <a href="https://abc17news.com/news/ap-national-news/2022/09/13/markets-shudder-on-dashed-inflation-hopes-dow-down-1000/">Expectations</a> · <a href="https://finance.yahoo.com/news/us-stocks-wall-st-tumbles-202741688.html">Closing move</a></div>
+    <div class="experiment">
+      <div class="filters"><strong>How often did the S&amp;P 500 rise?</strong>
+        <select aria-label="Filter by release year" id="year"><option value="">2022–2024</option><option>2022</option><option>2023</option><option>2024</option></select>
+        <select aria-label="Measurement period" id="window"><option value="3">Release day</option><option value="4">Next trading day</option></select>
+      </div>
+      <div id="results" aria-live="polite"></div>
+      <p id="reading"></p>
+      <details><summary>Check the dates and the method</summary>
+        <p>Each row compares the new annual inflation rate with the prior report. We use the U.S. all-items CPI-U before seasonal adjustment. Each stock move compares closing levels with the prior trading day, excluding dividends. The next day starts at the release day’s close.</p>
+        <p>These 36 past reports cannot tell us what caused a move, how big it was, or what would have been earned by trading on the news. A release-day return includes hours before the report came out. Select a date for the original release.</p>
+        <div class="scroll"><table><caption id="caption">CPI reports and S&amp;P 500 direction</caption><thead><tr><th>Release</th><th>Prior</th><th>New</th><th>Day</th><th>Next</th></tr></thead><tbody id="events"></tbody></table></div>
+        <p class="sources"><a href="https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexhistorical_us_table.htm">BLS rates</a> · <a href="https://fred.stlouisfed.org/series/SP500">S&amp;P 500 via FRED</a> · <a href="https://github.com/PrototypeVersions/ChatS/tree/main/research">Reproduce the study</a></p>
+      </details>
+    </div>
+    <p><strong>The better question</strong> &nbsp; How did the report compare with what people expected, and did bond yields move as that explanation predicts?</p>
+  </article>
+  <article class="story">
+    <div class="chapter">02 &nbsp; / &nbsp; Earnings</div>
+    <h3>Sales doubled. Why did the stock fall?</h3>
+    <p>On August 28, 2024, Nvidia reported record quarterly sales, up <strong>122%</strong> in a year. The next day, shares fell over <strong>6%</strong> while the S&amp;P 500 barely moved.</p>
+    <p>My first read would be that investors had set an unusually high bar. The company still expected sales to grow. But it also expected to keep slightly less of every dollar after production costs. A broad sell-off fits poorly. A sudden collapse in demand would need more evidence.</p>
+    <div class="sources"><a href="https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2025/">Nvidia’s report and forecast</a> · <a href="https://www.reuters.com/markets/us/nasdaq-sp-futures-flat-markets-assess-nvidias-results-2024-08-29/">Reuters market close</a></div>
+    <details class="reveal"><summary>Was demand really weakening? See the next quarter</summary>
+      <p>A useful test would have been whether sales slipped below the company’s forecast range of <strong>$31.85–33.15 billion</strong>. On November 20, Nvidia reported <strong>$35.08 billion</strong>. Its gross margin, the share left after direct costs, slipped from 75.1% to 74.6% under standard accounting rules.</p>
+      <p>The results weakened the case for collapsing demand. They also showed that concerns about margins had some basis. Neither observation tells us precisely why shareholders sold in August or whether the stock was cheap.</p>
+      <a class="sources" href="https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/">Read the November results ↗</a>
+    </details>
+    <p><strong>The better question</strong> &nbsp; At today’s price, how much can profits grow and still leave investors disappointed?</p>
+  </article>
+</section>
+</main>
+<footer class="wrap"><p>For research and education. AI can make mistakes. Check the sources before investing.</p><div><a href="brief.txt">Research guide</a><a href="https://github.com/PrototypeVersions/ChatS">GitHub ↗</a></div></footer>
+<dialog id="guide" aria-labelledby="help-title"><button id="close" aria-label="Close instructions">×</button>
+  <h2 id="help-title">Your first letter</h2>
+  <ol><li>Tap <strong>Copy full guide</strong>. The whole research method travels with it. No GitHub account or connection is needed.</li>
+    <li>Paste it into ChatGPT and send. It can work with your current subject, a question you add, or the latest U.S. market session.</li>
+    <li>Look for dated sources. If they’re missing, ask it to <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt">search the web</a>. A chat without search needs current facts from you.</li>
+    <li>Ask <strong>“What am I missing?”</strong> to investigate a better question. Say <strong>“Save this”</strong> and put its note in <a href="notebook.html">your notebook</a> to continue in another chat.</li></ol>
+  <p>If a long paste fails, save the text file and attach it with “Apply this guide to our conversation now.” Keep sensitive details out. This page has no live feed or connection to your chats.</p>
+</dialog>
+</body></html>
