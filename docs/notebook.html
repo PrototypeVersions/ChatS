@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf7ef">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Research notebook · The Market Letter</title>
 <link rel="icon" href="mark.svg?v=6148be97e2c2">
-<link rel="stylesheet" href="style.css?v=bc7bf8d89455">
-<script defer src="guide.js?v=c0f3224a2f07"></script>
+<link rel="stylesheet" href="style.css?v=0441bf300aef">
+<script defer src="guide.js?v=7ae58de2bef5"></script>
+<script defer src="topics.js?v=5f990ad4e230"></script>
+<script defer src="daily.js?v=669e7a49f51a"></script>
 <script defer src="records.js?v=ab422992dd58"></script>
-<script defer src="notebook.js?v=6d7c9f37a0a0"></script>
+<script defer src="notebook.js?v=e6ca6837e999"></script>
 </head>
 <body>
 <header class="wrap"><div class="top"><a class="date" href="./"><img src="mark.svg?v=6148be97e2c2" width="27" height="27" alt="">The Market Letter</a><nav><a href="./">← Back to the guide</a></nav></div></header>
@@ -38,6 +40,7 @@
       </select>
       <div id="other" hidden><label for="second">Compare with</label><select id="second"></select></div>
       <label class="check" id="withHistory"><input type="checkbox" id="all"> Include all earlier notes</label>
+      <label class="check"><input type="checkbox" id="includeIssue" disabled><span id="noteIssue">Checking for an updated market letter…</span></label>
       <button class="primary" id="carry">Copy guide &amp; notes</button>
       <p id="feedback" role="status"></p>
       <textarea id="transfer" hidden aria-label="Full guide and selected research" readonly rows="8"></textarea>
@@ -54,7 +57,7 @@
     <input type="date" id="due">
     <button class="primary" id="save">Save on this device</button>
     <p id="notice" role="status"></p>
-    <small>Nothing is sent to GitHub or synced to ChatGPT. Notes live in this browser’s site storage, unencrypted. Other users of this browser and code on the same web origin could access them. Keep personal and account details out.</small>
+    <small>Your notes are never sent to GitHub or synced to ChatGPT by this page. Notes live in this browser’s site storage, unencrypted. Other users of this browser and code on the same web origin could access them. Keep personal and account details out.</small>
   </section>
   <section class="backup">
     <h2>Keep a copy</h2>

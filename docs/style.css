@@ -144,3 +144,47 @@ input[type=date]{width:auto}
 }
 @media(max-width:370px){nav{gap:10px;font-size:13px}.top{font-size:13px}.desk{padding-inline:12px}}
 @media print{body{background:white}nav,.actions,.skip,.desk button,.bar,.shelf,footer,#custom{display:none}#latest{max-height:none}}
+
+/* Reading edition */
+body{font-size:18px}
+.top{font-size:16px}
+.intro h2{font-size:clamp(32px,3vw,37px)}
+.intro p,.follow p,.notebook small,.fine,.small-links,summary,.muted,#hint{font-size:17px}
+.intro p{font-size:18px}
+.attach{display:flex;align-items:center;gap:9px 26px;flex-wrap:wrap}
+.attach a,.attach label{margin:0;font-size:16px}
+.attach .check{min-height:34px}
+.check input{flex-shrink:0;margin:0;cursor:pointer}
+#topic{max-width:380px}
+#topicInfo{font-family:var(--serif);font-size:19px;margin:12px 0 18px}
+#letter{padding-top:34px;scroll-margin-top:10px}
+#report,#loading{max-width:870px;margin:0 auto}
+#loading:not(:empty){padding-top:21px;color:var(--rust)}
+#report h3{font-size:clamp(31px,3.4vw,42px);letter-spacing:-.035em;margin:25px 0 12px}
+#report p,#report ul{font:21px/1.5 var(--serif);margin:10px 0 18px}
+#report h4{color:var(--green);margin:17px 0 4px;font-size:19px}
+#report details{border-top:1px solid var(--line)}
+#report details[open]{padding-bottom:14px}
+#report .chapter{letter-spacing:.09em}
+#report .bar{border-top:1px solid var(--line);padding-top:20px}
+#report .fine{font:16px/1.6 var(--sans);margin:14px 0 0;color:var(--muted)}
+#report ul,#report ol{padding-left:25px}
+#report li{margin:8px 0}
+#report ol{font-size:17px}
+#report button{font-size:17px}
+#report summary,#custom summary{font-size:18px}
+#loading:empty{display:none}
+@media(max-width:710px){
+ .top,.top nav{font-size:15px}.top nav{gap:14px}
+ .mast p{font-size:20px}
+ .intro p,.follow p,.attach a,.attach label,.notebook small{font-size:17px}
+ .intro h2{font-size:30px}
+ .section-label span{font-size:18px}
+ .actions .primary{font-size:18px}
+ #report p,#report ul{font-size:20px}
+ .small-links button,nav a,nav button,.attach a{padding-block:7px}
+ .attach a{margin-left:30px}
+ #report button{font-size:16px}
+ .section-label h2{font-size:14px}
+}
+@media(max-width:370px){.top nav{font-size:14px;gap:10px}.top .date{font-size:14px}.top{gap:8px}.notebook h1{font-size:39px}}

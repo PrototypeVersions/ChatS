@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "session": "2026-12-22",
+  "kind": "close",
+  "previous": null,
+  "topic": "breadth",
+  "headline": "Most S&P 500 stocks rose. Why did the index fall?",
+  "lead": "The largest stocks carry the most weight. Losses in chip companies were big enough to outweigh gains in most of the index. I’d look first at the chip industry before reading this as a broad retreat. [1] [2] [3]",
+  "facts": [
+    "The S&P 500 closed at 7,318.07, down 0.4%. The Nasdaq Composite lost 1.1%. A majority of S&P 500 stocks finished higher. [1]",
+    "The Philadelphia Semiconductor Index fell 4.6%. Nvidia dropped 4.6%, AMD 5.8% and Broadcom 2.7%. The decline extended beyond Nvidia. [2]",
+    "The House passed the Export Controls Modernization Act at 4:33 p.m. ET on December 21, after Monday’s regular close. Passage in the House alone does not establish when new rules take effect. [4] [5]"
+  ],
+  "reason": "Tighter export rules could limit which customers chipmakers can serve. The timing fits and several suppliers fell together. That gives the industry explanation more weight than a story confined to Nvidia. The size of any lost sales is still unknown. [2] [4]",
+  "rival": "Nvidia also faced a credit downgrade. That could matter to the company, but AMD fell even more. The small-company Russell 2000 lost 0.7% too, so some weakness extended outside large technology stocks. [1] [2]",
+  "next": "The BEA lists November income and spending data for December 23 at 8:30 a.m. ET. If chip stocks and other rate-sensitive shares move together after the release, check yields before attributing the move to exports. [6]",
+  "review": "Opening entry. The test starts at the December 22 close. A single follow-up window can measure persistence, but cannot establish what caused the first decline.",
+  "test": {
+    "opened": "2026-12-22",
+    "due": "2026-12-30",
+    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
+    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "AP · December 22 closing figures",
+      "https://apnews.com/article/wall-street-stocks-dow-nasdaq-81b7338f9b46570a9ce82b7cd2427304"
+    ],
+    [
+      "Reuters · Chip shares and export legislation",
+      "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    ],
+    [
+      "S&P Dow Jones Indices · How weighting works",
+      "https://www.spglobal.com/spdji/en/documents/education/faq-sp-500-equal-weight-index.pdf"
+    ],
+    [
+      "House Clerk · Vote 382",
+      "https://clerk.house.gov/Votes/2026382"
+    ],
+    [
+      "NYSE · Hours and holiday calendar",
+      "https://www.nyse.com/trade/hours-calendars"
+    ],
+    [
+      "BEA · Release schedule",
+      "https://www.bea.gov/news/schedule/full"
+    ]
+  ]
+}

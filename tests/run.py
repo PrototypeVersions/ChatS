@@ -1,5 +1,6 @@
 """No third-party packages. Requires Node.js or the macOS JSC command."""
 from pathlib import Path
+import json
 import re
 import shutil
 import subprocess
@@ -23,13 +24,20 @@ for name in ['index','notebook','gift']:
 for svg in (root/'docs').glob('*.svg'):
     ET.parse(svg)
 paths = ['docs/guide.js','docs/letter.js','docs/records.js','docs/study.js','tests/check.js']
+paths.extend(['docs/topics.js','docs/daily.js'])
+data = {p.stem:json.loads(p.read_text()) for p in (root/'docs'/'daily').glob('*.json')}
+payload = 'const editions = JSON.parse(' + json.dumps(json.dumps(data)) + ');'
 node = shutil.which('node')
 if node:
     code = '\n'.join((root/p).read_text() for p in paths)
-    subprocess.run([node,'-'],input=code,text=True,check=True)
+    subprocess.run([node,'-'],input=code+'\n'+payload+'\n'+(root/'tests/daily.js').read_text(),text=True,check=True)
     for path in ['docs/app.js','docs/notebook.js']:
         subprocess.run([node,'--check',path],cwd=root,check=True)
 else:
     jsc = shutil.which('jsc') or '/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc'
-    subprocess.run([jsc]+paths,cwd=root,check=True)
+    import tempfile
+    with tempfile.TemporaryDirectory() as work:
+        fixture = Path(work)/'fixture.js'
+        fixture.write_text(payload)
+        subprocess.run([jsc]+paths+[str(fixture),'tests/daily.js'],cwd=root,check=True)
 subprocess.run([sys.executable,'research/check_study.py']+sys.argv[1:],check=True,cwd=root)

@@ -5,40 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf7ef">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>The Market Letter · Make sense of the stock market</title>
 <meta name="description" content="Ask ChatGPT what changed on Wall Street, why it matters and what would change the answer. Read two short investigations and check the evidence yourself.">
 <link rel="icon" href="mark.svg?v=6148be97e2c2">
-<link rel="stylesheet" href="style.css?v=bc7bf8d89455">
-<script defer src="guide.js?v=c0f3224a2f07"></script>
+<link rel="stylesheet" href="style.css?v=0441bf300aef">
+<script defer src="guide.js?v=7ae58de2bef5"></script>
+<script defer src="topics.js?v=5f990ad4e230"></script>
+<script defer src="daily.js?v=669e7a49f51a"></script>
 <script defer src="letter.js?v=f40284044519"></script>
 <script defer src="study.js?v=a657de17f327"></script>
-<script defer src="app.js?v=9347fec2eb8e"></script>
+<script defer src="app.js?v=0a950f29fbba"></script>
 </head>
 <body>
 <a class="skip" href="#ask">Skip to your question</a>
 <header class="wrap">
   <div class="top"><div class="date"><img src="mark.svg?v=6148be97e2c2" width="27" height="27" alt=""><time id="date">U.S. markets</time></div>
-    <nav><a href="notebook.html">Notebook</a><a href="#notes">Field notes</a><button id="help">How it works</button></nav>
+    <nav><a href="#letter">Daily letter</a><a href="notebook.html">Notebook</a><button id="help">How it works</button></nav>
   </div>
   <div class="mast">
-    <div><h1>The Market <em>Letter</em></h1><p>A field guide for asking better questions<br class="wide"> about the stock market.</p></div>
+    <div><h1>The Market <em>Letter</em></h1><p>What moved the market, why it matters,<br class="wide"> and what to ask next.</p></div>
     <img src="harbor.svg?v=ed90183ca610" alt="A ferry crossing New York Harbor at sunrise" width="610" height="215">
   </div>
   <div id="gift" hidden><span aria-hidden="true">♥</span> <b>For Mom</b> <span>I made this for all the times you wanted a better answer than “maybe.” With love, always.</span></div>
 </header>
 <main class="wrap">
-<noscript><p>Copy the <a href="brief.txt?v=346bd032c555">research instructions</a> into ChatGPT and add a question. Turn on JavaScript for the interactive letter.</p></noscript>
+<noscript><p>Copy the <a href="brief.txt?v=f784f4b8cc7c">research instructions</a> into ChatGPT and add a question. Turn on JavaScript for the interactive letter.</p></noscript>
 <section id="ask" aria-label="Bring the guide into ChatGPT">
   <div class="desk">
     <div class="eyebrow">Start here</div>
     <div class="intro">
-      <div><h2>Bring the guide into your chat.</h2><p>Paste it into ChatGPT and press send. It asks for a second look at the stock you’re discussing, or a market briefing in a new chat. Look for the key numbers, the best counterargument and what would change the answer.</p></div>
+      <div><h2>Ask about any stock or the whole market.</h2><p>Copy the guide, paste it into ChatGPT and press send. It asks for a fresh look at the stock you’re discussing. In a new chat, it asks for a market briefing.</p></div>
       <div class="actions">
         <button id="copy" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg><span>Copy full guide</span></button>
-        <div class="small-links"><button id="view" aria-controls="manual">Read guide</button><a download="The-Market-Letter.txt" href="brief.txt?v=346bd032c555">Save .txt</a></div>
+        <div class="small-links"><button id="view" aria-controls="manual">Preview</button><button id="download">Save as file</button></div>
       </div>
     </div>
+    <div class="attach"><label class="check"><input id="include" type="checkbox" disabled><span id="what">Checking for the latest letter…</span></label><a href="#letter" id="readIssue">Read it here ↓</a></div>
     <p class="status" id="status" role="status"></p>
     <div id="after" hidden>Return to your conversation or <a href="https://chatgpt.com/" target="_blank" rel="noreferrer noopener">open ChatGPT ↗</a>. For a new chat, paste the guide again.</div>
     <div id="manual" hidden><label for="prompt">The text to paste into ChatGPT</label><textarea id="prompt" readonly rows="12"></textarea></div>
@@ -54,17 +57,44 @@
       </div>
       <label id="title" for="question">My question</label>
       <textarea id="question" rows="2" aria-describedby="hint" placeholder="Optional • Add a question of your own" autocomplete="off"></textarea>
-      <small id="hint"></small><button class="primary" id="customCopy">Copy guide &amp; question</button>
+      <small id="hint"></small>
+      <label for="topic">Research to include</label>
+      <select id="topic"><option value="auto">Choose for me</option><option value="none">General guide only, no extra topic</option></select>
+      <div id="topicInfo"></div>
+      <button class="primary" id="customCopy">Copy guide &amp; question</button>
     </details>
   </div>
 </section>
 
+<section id="letter" aria-label="Daily market letter">
+  <div class="section-label"><h2>The daily letter</h2><span id="issueDate">US markets · Eastern time</span></div>
+  <div id="loading" role="status">Checking for the latest edition…</div>
+  <div id="report" hidden>
+    <h3 id="headline"></h3>
+    <p id="lead"></p>
+    <details id="more"><summary>Read the evidence and the other side</summary>
+      <ul id="facts"></ul>
+      <h4>Why it matters</h4><p id="reason"></p>
+      <h4>What else could explain it?</h4><p id="rival"></p>
+      <h4>What to watch next</h4><p id="watch"></p>
+      <h4>Check the sources</h4><ol id="refs"></ol>
+    </details>
+    <details id="research"><summary>Put the idea to the test</summary>
+      <div class="chapter" id="dates"></div><h4 id="hypothesis"></h4><p id="rule"></p>
+      <h4>What we’ve learned so far</h4><p id="review"></p>
+    </details>
+    <div class="bar"><button class="lined" id="investigate">Copy a deeper question about this letter</button><button id="earlier">← Previous letter</button><button id="newest">Latest letter</button></div>
+    <div id="caseStatus" class="status" role="status"></div>
+    <p class="fine">AI-assisted research · <a href="#notes">See two worked examples</a> · <a href="https://github.com/PrototypeVersions/ChatS/tree/main/docs/daily">All editions ↗</a></p>
+  </div>
+</section>
+
 <section id="next">
-  <div class="section-label"><h2>After the first answer</h2><span>Type any of these in the same chat</span></div>
+  <div class="section-label"><h2>Where to go next</h2><span>Ask in your own words</span></div>
   <div class="follow">
-    <div><h3>“Challenge it”</h3><p>Check the strongest evidence against the conclusion.</p></div>
-    <div><h3>“Teach me”</h3><p>Find the key number in the original source and work through it together.</p></div>
-    <div><h3>“Save this”</h3><p>Get a research note to paste into <a href="notebook.html">your notebook</a> and pick up later.</p></div>
+    <div><h3>“What might we be missing?”</h3><p>Have ChatGPT check a competing explanation and show you what it found.</p></div>
+    <div><h3>“Show me how you know.”</h3><p>Look at the original source and work through the key number together.</p></div>
+    <div><h3>“Save this for later.”</h3><p>Get a note to paste into <a href="notebook.html">your notebook</a> and pick up in another chat.</p></div>
   </div>
 </section>
 
@@ -108,13 +138,13 @@
   </article>
 </section>
 </main>
-<footer class="wrap"><p>For research and education. AI can make mistakes. Check the sources before investing.</p><div><a href="brief.txt?v=346bd032c555">Research guide</a><a href="gift.html" id="print" hidden>Print card</a><a href="https://github.com/PrototypeVersions/ChatS">GitHub ↗</a></div></footer>
+<footer class="wrap"><p>For research and education. AI can make mistakes. Check the sources before investing.</p><div><a href="brief.txt?v=f784f4b8cc7c">Research guide</a><a href="gift.html" id="print" hidden>Print card</a><a href="https://github.com/PrototypeVersions/ChatS">GitHub ↗</a></div></footer>
 <dialog id="guide" aria-labelledby="help-title"><button id="close" aria-label="Close instructions">×</button>
   <h2 id="help-title">Your first letter</h2>
-  <ol><li>Tap <strong>Copy full guide</strong>. The whole research method travels with it. No GitHub account or connection is needed.</li>
+  <ol><li>Choose <strong>Copy full guide</strong>. The research method, a relevant topic and the latest available letter travel together when selected. No GitHub account or connection is needed.</li>
     <li>Paste it into ChatGPT and send. It can work with your current subject, a question you add, or the latest U.S. market session.</li>
     <li>Look for dated sources. If they’re missing, ask it to <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt">search the web</a>. A chat without search needs current facts from you.</li>
     <li>Ask <strong>“What am I missing?”</strong> to investigate a better question. Say <strong>“Save this”</strong> and put its note in <a href="notebook.html">your notebook</a> to continue in another chat.</li></ol>
-  <p>If a long paste fails, save the text file and attach it with “Apply this guide to our conversation now.” Keep sensitive details out. This page has no live feed or connection to your chats.</p>
+  <p>If a long paste fails, choose <strong>Save as file</strong> and use the text file and attach it with “Apply this guide to our conversation now.” Keep sensitive details out. The daily letter uses the latest verified close. It is not a live quote service. Your questions stay in your browser until you share them.</p>
 </dialog>
 </body></html>

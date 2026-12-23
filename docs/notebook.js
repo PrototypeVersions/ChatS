@@ -92,11 +92,21 @@ el('save').onclick = () => {
   } catch (err) { el('notice').textContent = err.message; }
 };
 el('task').onchange = el('second').onchange = el('all').onchange = resetTransfer;
+let latestIssue=null;
+Daily.get().then(item=>{
+  latestIssue=item;
+  const usable=Daily.fresh(item);
+  el('includeIssue').disabled=!usable;
+  el('includeIssue').checked=usable;
+  el('noteIssue').textContent=usable?'Include the '+item.date+' market letter':'Daily letter out of date · excluded';
+}).catch(()=>{el('noteIssue').textContent='Daily letter unavailable · your notes still work';});
 el('carry').onclick = async () => {
   resetTransfer();
   let content;
   try {
-    content = Records.resume(guideText, notes, active, el('task').value, el('second').value, el('all').checked);
+    const id=Topics.select(active,'current','');
+    const guide=Daily.enrich(guideText,el('includeIssue').checked ? latestIssue : null,id);
+    content = Records.resume(guide, notes, active, el('task').value, el('second').value, el('all').checked);
   } catch (err) { el('feedback').textContent = err.message; return; }
   try {
     await navigator.clipboard.writeText(content);
