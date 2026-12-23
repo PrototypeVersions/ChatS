@@ -6,7 +6,7 @@ The versioned public method and examples live in this repository. Readers keep p
 
 This is a static site with no dependencies or keys. Serve the docs directory using `python3 -m http.server --directory docs --bind 127.0.0.1 8000` and open http://127.0.0.1:8000/. GitHub Pages publishes main’s docs directory. The optional #mom fragment displays a dedication.
 
-- Edit `docs/brief.txt`, the canonical portable text. Run `python3 build.py` to regenerate `docs/guide.js`, which embeds the same text for offline copying. Keep the plain text usable by itself.
+- Edit `docs/brief.txt`, the canonical portable text. Run `python3 build.py` after every change to a site asset. It updates versioned asset links and regenerates `docs/guide.js`, which embeds the same text for offline copying. Keep the plain text usable by itself.
 - Run `python3 tests/run.py` with Python 3.9+ and Node.js or macOS JavaScriptCore. For market data verification supply the path to a [local FRED CSV](research/README.md).
 - After a change, check the homepage with and without the dedication, a blank topic, a specific company and a long paste. Inspect the copied text. Verify that the notebook retains a dated test through a new entry, backup import and an unrelated second investigation. Test with storage and clipboard permission denied.
 - Keep imports as plain text. Preserve the versioned storage key or provide a tested migration. The notebook uses browser storage under a shared GitHub Pages origin. No analytics, third-party scripts, automated trades or secrets.

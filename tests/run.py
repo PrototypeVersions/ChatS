@@ -18,7 +18,7 @@ for name in ['index','notebook','gift']:
         if key not in ids:
             sys.exit('Unbound ID '+key)
     for path in re.findall(r'(?:src|href)="([^"]+)"',html):
-        if not path.startswith(('https://','#')) and not (root/'docs'/path.split('#')[0]).exists():
+        if not path.startswith(('https://','#')) and not (root/'docs'/path.split('#')[0].split('?')[0]).exists():
             sys.exit('Missing '+path)
 for svg in (root/'docs').glob('*.svg'):
     ET.parse(svg)
