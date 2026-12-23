@@ -33,7 +33,7 @@
   <div class="desk">
     <div class="eyebrow">Start here</div>
     <div class="intro">
-      <div><h2>Bring the guide into your chat.</h2><p>Copy it, paste it into any ChatGPT conversation and press send. It asks for a fresh look at the stock you’re discussing. In a new chat, it asks for today’s market briefing.</p></div>
+      <div><h2>Bring the guide into your chat.</h2><p>Paste it into ChatGPT and press send. It asks for a second look at the stock you’re discussing, or a market briefing in a new chat. Look for the key numbers, the best counterargument and what would change the answer.</p></div>
       <div class="actions">
         <button id="copy" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg><span>Copy full guide</span></button>
         <div class="small-links"><button id="view" aria-controls="manual">Read guide</button><a download="The-Market-Letter.txt" href="brief.txt">Save .txt</a></div>
@@ -90,6 +90,7 @@
       </details>
     </div>
     <p><strong>The better question</strong> &nbsp; How did the report compare with what people expected, and did bond yields move as that explanation predicts?</p>
+    <button class="lined explore" data-case="cpi">Copy guide &amp; inflation question</button><div role="status" class="status"></div>
   </article>
   <article class="story">
     <div class="chapter">02 &nbsp; / &nbsp; Earnings</div>
@@ -99,14 +100,15 @@
     <div class="sources"><a href="https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2025/">Nvidia’s report and forecast</a> · <a href="https://www.reuters.com/markets/us/nasdaq-sp-futures-flat-markets-assess-nvidias-results-2024-08-29/">Reuters market close</a></div>
     <details class="reveal"><summary>Was demand really weakening? See the next quarter</summary>
       <p>A useful test would have been whether sales slipped below the company’s forecast range of <strong>$31.85–33.15 billion</strong>. On November 20, Nvidia reported <strong>$35.08 billion</strong>. Its gross margin, the share left after direct costs, slipped from 75.1% to 74.6% under standard accounting rules.</p>
-      <p>The results weakened the case for collapsing demand. They also showed that concerns about margins had some basis. Neither observation tells us precisely why shareholders sold in August or whether the stock was cheap.</p>
+      <p>The results weakened the case for collapsing demand. The lower margin was within the company’s earlier 73.9–74.9% forecast. A decline can be real and still be expected. Neither observation tells us precisely why shareholders sold in August or whether the stock was cheap.</p>
       <a class="sources" href="https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2025/">Read the November results ↗</a>
     </details>
     <p><strong>The better question</strong> &nbsp; At today’s price, how much can profits grow and still leave investors disappointed?</p>
+    <button class="lined explore" data-case="earnings">Copy guide &amp; valuation question</button><div role="status" class="status"></div>
   </article>
 </section>
 </main>
-<footer class="wrap"><p>For research and education. AI can make mistakes. Check the sources before investing.</p><div><a href="brief.txt">Research guide</a><a href="https://github.com/PrototypeVersions/ChatS">GitHub ↗</a></div></footer>
+<footer class="wrap"><p>For research and education. AI can make mistakes. Check the sources before investing.</p><div><a href="brief.txt">Research guide</a><a href="gift.html" id="print" hidden>Print card</a><a href="https://github.com/PrototypeVersions/ChatS">GitHub ↗</a></div></footer>
 <dialog id="guide" aria-labelledby="help-title"><button id="close" aria-label="Close instructions">×</button>
   <h2 id="help-title">Your first letter</h2>
   <ol><li>Tap <strong>Copy full guide</strong>. The whole research method travels with it. No GitHub account or connection is needed.</li>

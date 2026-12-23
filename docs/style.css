@@ -105,7 +105,7 @@ footer div,.bar{gap:18px;flex-wrap:wrap}
 .shelf{border-block:1px solid var(--line);margin:26px 0;gap:16px;padding:18px 0}
 .shelf select{flex:1}
 .shelf label{margin:0}
-.lined{padding:9px 15px;font-size:16px;min-height:44px}
+.explore{font:600 16px var(--sans)}.lined{padding:9px 15px;font-size:16px;min-height:44px}
 .notebook .desk{padding-bottom:22px}
 #resume{scroll-margin-top:20px;overflow-wrap:anywhere}
 #name{margin:10px 0 16px}

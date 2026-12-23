@@ -5,7 +5,10 @@ byId('date').textContent = date.toLocaleDateString('en-US', {
   weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York'
 });
 function dedication() {
-  if (location.hash === '#mom') byId('gift').hidden = false;
+  if (location.hash === '#mom') {
+    byId('gift').hidden = false;
+    byId('print').hidden = false;
+  }
 }
 dedication();
 window.addEventListener('hashchange', dedication);
@@ -102,3 +105,27 @@ function showStudy() {
 }
 byId('year').onchange = byId('window').onchange = showStudy;
 showStudy();
+
+const examples = {
+  cpi: 'Investigate why slower inflation can accompany a sell-off. Start with the September 13, 2022 US CPI release, distinguish prior readings from pre-release forecasts and check bond yields. Find a second case testing the rival explanation. Then check the latest available report. Can annual headline surprises tell us more than the change from last month? Define a fair test before counting. Distinguish an explanation from a tradable signal. Finish with a portable research note.',
+  earnings: 'On August 28, 2024 Nvidia reported record sales. Examine the following trading day and the November 20 results. What did the later figures actually rule out? Now use the latest verified filing and share price to estimate what earnings growth might justify that price at two different ending multiples. Label assumptions and show how the conclusion could fail. Teach me how to repeat the calculation. Finish with a portable research note.'
+};
+document.querySelectorAll('[data-case]').forEach(button => {
+  button.onclick = async () => {
+    const status = button.nextElementSibling;
+    const message = Letter.compose(guideText,'current',examples[button.dataset.case],true);
+    try {
+      await navigator.clipboard.writeText(message);
+      status.textContent = 'Copied. Paste into ChatGPT to investigate this case.';
+    } catch {
+      status.textContent = 'Copy the selected text, then paste into ChatGPT.';
+      const area = document.createElement('textarea');
+      area.readOnly = true;
+      area.value = message;
+      area.setAttribute('aria-label','Guide and research question');
+      status.append(area);
+      area.focus();
+      area.select();
+    }
+  };
+});
