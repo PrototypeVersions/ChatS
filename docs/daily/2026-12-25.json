@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "session": "2026-12-24",
+  "kind": "holiday",
+  "previous": "2026-12-23",
+  "topic": "chips",
+  "headline": "Does the chip export bill put an $11 billion hole in Nvidia’s forecast?",
+  "lead": "No. The $11.05 billion counts last quarter’s sales across several businesses to customers headquartered in China and Hong Kong. Nvidia’s November 17 forecast of $130 billion for the next quarter already assumed zero sales of data center computing chips to China. [1] [2]",
+  "facts": [
+    "The U.S. stock market was closed for Christmas. At the December 24 early close at 1 p.m. ET, the S&P 500 finished up 0.71% at 7,430.93. [3] [4] The Philadelphia Semiconductor Index (SOX) fell 0.90% to 9,743.25, even as Nvidia gained 0.7%. [5] [6]",
+    "On December 25, after the last U.S. session, China’s commerce ministry pledged countermeasures in response to President Trump’s stated plan to sign the bill. The ministry named no products. [7]"
+  ],
+  "reason": "A buyer’s headquarters tells you neither where the chips went nor which ones it bought. Nvidia’s $11.05 billion includes gaming, networking and automotive products. A narrower figure is $2.4 billion in Hopper data center sales to China in the quarter ended October 25, about 2.1% of company revenue. Nvidia said in November it had stopped shipping its H200 chip there. Subtracting another $2.4 billion from the forecast would count that slowdown twice. [1] [2]",
+  "rival": "Investors may still have been counting on sales to resume. But on December 15, Reuters reported that Nvidia had paused China deliveries of four products that U.S. rules still allowed. The sources gave no reason or end date. Even without tighter rules, a rebound was already uncertain. [8]",
+  "next": "At the December 28 close, compare Nvidia with SOX again. If Nvidia keeps outperforming while chips lag the S&P 500, look beyond Nvidia’s China sales for the industry’s weakness. [3] [5] [6]",
+  "review": "SOX lost Wednesday’s lead. From December 22 through December 24, SOX gained 0.83% from 9,662.64 and the S&P 500 gained 1.54% from 7,318.07. SOX trails by 0.71 percentage points, consistent with our prediction. Three sessions remain through December 30. The gap alone can’t tell us why chips lagged. [3] [4] [5] [9]",
+  "test": {
+    "opened": "2026-12-22",
+    "due": "2026-12-30",
+    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
+    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "Nvidia · Form 10-Q for the quarter ended October 25, geographic revenue and H200 shipments",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    ],
+    [
+      "Nvidia · November 17 results and fourth-quarter outlook",
+      "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    ],
+    [
+      "NYSE · December 24 early close and Christmas holiday",
+      "https://www.nyse.com/trade/hours-calendars"
+    ],
+    [
+      "S&P Dow Jones Indices · S&P 500 price index, December 24",
+      "https://www.spglobal.com/spdji/en/indices/equity/sp-500/?index=&p="
+    ],
+    [
+      "Nasdaq via FRED · SOX closes, December 22–24",
+      "https://fred.stlouisfed.org/series/NASDAQSOX"
+    ],
+    [
+      "Reuters · December 24 market close and chip stocks",
+      "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    ],
+    [
+      "China Ministry of Commerce · December 25 response to the export bill (Chinese)",
+      "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
+    ],
+    [
+      "Reuters · December 15 report on shipments of permitted chips",
+      "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    ],
+    [
+      "S&P Dow Jones Indices via FRED · December 22 and 23 closes",
+      "https://fred.stlouisfed.org/series/SP500"
+    ]
+  ]
+}

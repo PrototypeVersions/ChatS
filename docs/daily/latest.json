@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-23",
-  "session": "2026-12-23",
-  "kind": "close",
-  "previous": "2026-12-22",
+  "date": "2026-12-25",
+  "session": "2026-12-24",
+  "kind": "holiday",
+  "previous": "2026-12-23",
   "topic": "chips",
-  "headline": "Did the U.S.–China trade truce clear the way for more chip sales?",
-  "lead": "No. The six-month extension keeps tariff limits in place, but a U.S. official told Reuters that chip export controls fall outside the deal. Chip stocks rallied Wednesday and still recovered only 36% of the points they lost Tuesday. [1] [2]",
+  "headline": "Does the chip export bill put an $11 billion hole in Nvidia’s forecast?",
+  "lead": "No. The $11.05 billion counts last quarter’s sales across several businesses to customers headquartered in China and Hong Kong. Nvidia’s November 17 forecast of $130 billion for the next quarter already assumed zero sales of data center computing chips to China. [1] [2]",
   "facts": [
-    "At the 4 p.m. ET close, the S&P 500 was up 0.82% at 7,378.44. The Philadelphia Semiconductor Index (SOX) gained about 1.7%. [2] [3] [4]",
-    "Nvidia turned higher in the morning and finished up 4.4%. AP reports that gains in Nvidia, Broadcom and AMD accelerated as the extension was announced near the close. The rebound was already underway. [5]"
+    "The U.S. stock market was closed for Christmas. At the December 24 early close at 1 p.m. ET, the S&P 500 finished up 0.71% at 7,430.93. [3] [4] The Philadelphia Semiconductor Index (SOX) fell 0.90% to 9,743.25, even as Nvidia gained 0.7%. [5] [6]",
+    "On December 25, after the last U.S. session, China’s commerce ministry pledged countermeasures in response to President Trump’s stated plan to sign the bill. The ministry named no products. [7]"
   ],
-  "reason": "A tariff affects what a buyer pays. A required export license can hold up the sale itself. If enacted, the bill Congress passed would require Commerce to send lawmakers details at least 15 days before approving certain chip licenses. For every 100 units of a covered chip shipped for U.S. use, the proposed ceiling for China and Macau combined is 50. January’s Commerce rule already used a 50% ceiling for some chips, measured in computing power. Lost sales depend on which previously eligible orders would now be blocked. [5] [6] [7]",
-  "rival": "Lower bond yields can make future profits more valuable today. At 8:30 a.m. ET, the government reported that the price index for personal consumption expenditures rose just 0.1% in November, down from 0.3% in October. Yet the 10-year Treasury yield was 5.02% both late Tuesday and late Wednesday. That weakens the case for a rally driven by falling yields. [5] [8]",
-  "next": "At the December 24 early close (1 p.m. ET), another SOX gain relative to the S&P 500 without a licensing change would further weaken the case for persistent export fears. [4]",
-  "review": "The starting date matters. SOX is still 2.9% below Monday’s close, but our forecast began at Tuesday’s close, after the selloff. Since then SOX has beaten the S&P 500 by about 0.9 percentage points. That first session goes against our forecast. Four sessions remain through December 30. [2] [3] [4]",
+  "reason": "A buyer’s headquarters tells you neither where the chips went nor which ones it bought. Nvidia’s $11.05 billion includes gaming, networking and automotive products. A narrower figure is $2.4 billion in Hopper data center sales to China in the quarter ended October 25, about 2.1% of company revenue. Nvidia said in November it had stopped shipping its H200 chip there. Subtracting another $2.4 billion from the forecast would count that slowdown twice. [1] [2]",
+  "rival": "Investors may still have been counting on sales to resume. But on December 15, Reuters reported that Nvidia had paused China deliveries of four products that U.S. rules still allowed. The sources gave no reason or end date. Even without tighter rules, a rebound was already uncertain. [8]",
+  "next": "At the December 28 close, compare Nvidia with SOX again. If Nvidia keeps outperforming while chips lag the S&P 500, look beyond Nvidia’s China sales for the industry’s weakness. [3] [5] [6]",
+  "review": "SOX lost Wednesday’s lead. From December 22 through December 24, SOX gained 0.83% from 9,662.64 and the S&P 500 gained 1.54% from 7,318.07. SOX trails by 0.71 percentage points, consistent with our prediction. Three sessions remain through December 30. The gap alone can’t tell us why chips lagged. [3] [4] [5] [9]",
   "test": {
     "opened": "2026-12-22",
     "due": "2026-12-30",
@@ -23,36 +23,40 @@
   },
   "sources": [
     [
-      "Reuters · December 23 trade extension and its limits",
-      "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+      "Nvidia · Form 10-Q for the quarter ended October 25, geographic revenue and H200 shipments",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     ],
     [
-      "Investing.com · SOX closes, December 21–23",
-      "https://www.investing.com/indices/phlx-semiconductor-historical-data"
+      "Nvidia · November 17 results and fourth-quarter outlook",
+      "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
     ],
     [
-      "Reuters · December 23 closing figures",
-      "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
-    ],
-    [
-      "NYSE · Regular hours and December 24 early close",
+      "NYSE · December 24 early close and Christmas holiday",
       "https://www.nyse.com/trade/hours-calendars"
     ],
     [
-      "AP · December 23 chip rally and Treasury yields",
-      "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
+      "S&P Dow Jones Indices · S&P 500 price index, December 24",
+      "https://www.spglobal.com/spdji/en/indices/equity/sp-500/?index=&p="
     ],
     [
-      "GovInfo · S. 6088, section 2, proposed section 1758A(b)",
-      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+      "Nasdaq via FRED · SOX closes, December 22–24",
+      "https://fred.stlouisfed.org/series/NASDAQSOX"
     ],
     [
-      "Federal Register · January 15, 2026 chip license rule",
-      "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm"
+      "Reuters · December 24 market close and chip stocks",
+      "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
     ],
     [
-      "BEA · November personal income and outlays, December 23",
-      "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      "China Ministry of Commerce · December 25 response to the export bill (Chinese)",
+      "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
+    ],
+    [
+      "Reuters · December 15 report on shipments of permitted chips",
+      "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    ],
+    [
+      "S&P Dow Jones Indices via FRED · December 22 and 23 closes",
+      "https://fred.stlouisfed.org/series/SP500"
     ]
   ]
 }
