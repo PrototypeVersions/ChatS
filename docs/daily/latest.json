@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "session": "2026-12-24",
-  "kind": "holiday",
-  "previous": "2026-12-23",
+  "kind": "weekend",
+  "previous": "2026-12-25",
   "topic": "chips",
-  "headline": "Does the chip export bill put an $11 billion hole in Nvidia’s forecast?",
-  "lead": "No. The $11.05 billion counts last quarter’s sales across several businesses to customers headquartered in China and Hong Kong. Nvidia’s November 17 forecast of $130 billion for the next quarter already assumed zero sales of data center computing chips to China. [1] [2]",
+  "headline": "Can an export bill affect a chipmaking machine that’s already in China?",
+  "lead": "Yes. Under Section 3 of the chip export bill, a supplier could need a license even to update a machine’s software remotely. So a company like Applied Materials could face delays collecting service revenue years after selling the machine. [1] [2]",
   "facts": [
-    "The U.S. stock market was closed for Christmas. At the December 24 early close at 1 p.m. ET, the S&P 500 finished up 0.71% at 7,430.93. [3] [4] The Philadelphia Semiconductor Index (SOX) fell 0.90% to 9,743.25, even as Nvidia gained 0.7%. [5] [6]",
-    "On December 25, after the last U.S. session, China’s commerce ministry pledged countermeasures in response to President Trump’s stated plan to sign the bill. The ministry named no products. [7]"
+    "U.S. markets were closed Friday for Christmas. At Thursday’s 1 p.m. ET early close, the S&P 500 rose 0.71% to 7,430.93 while the Philadelphia Semiconductor Index (SOX) fell 0.90% to 9,743.25. [3] [4] [5]",
+    "At 12:38 p.m. ET on December 24, NBC reported that President Trump planned to sign the bill. SOX was already down about 0.2%. Roughly three quarters of its daily loss came in the last 22 minutes. [6] [7]"
   ],
-  "reason": "A buyer’s headquarters tells you neither where the chips went nor which ones it bought. Nvidia’s $11.05 billion includes gaming, networking and automotive products. A narrower figure is $2.4 billion in Hopper data center sales to China in the quarter ended October 25, about 2.1% of company revenue. Nvidia said in November it had stopped shipping its H200 chip there. Subtracting another $2.4 billion from the forecast would count that slowdown twice. [1] [2]",
-  "rival": "Investors may still have been counting on sales to resume. But on December 15, Reuters reported that Nvidia had paused China deliveries of four products that U.S. rules still allowed. The sources gave no reason or end date. Even without tighter rules, a rebound was already uncertain. [8]",
-  "next": "At the December 28 close, compare Nvidia with SOX again. If Nvidia keeps outperforming while chips lag the S&P 500, look beyond Nvidia’s China sales for the industry’s weakness. [3] [5] [6]",
-  "review": "SOX lost Wednesday’s lead. From December 22 through December 24, SOX gained 0.83% from 9,662.64 and the S&P 500 gained 1.54% from 7,318.07. SOX trails by 0.71 percentage points, consistent with our prediction. Three sessions remain through December 30. The gap alone can’t tell us why chips lagged. [3] [4] [5] [9]",
+  "reason": "The bill covers repairs at certain factories, too. Applied Materials already needs licenses for some work in China. How much more could be affected? Its fiscal 2026 report shows $9.33 billion in sales to facilities in China across all businesses and $6.90 billion in Global Services sales worldwide. Neither total tells us which service contracts in China would face new restrictions. [1] [2]",
+  "rival": "A general retreat from technology fits poorly. The Nasdaq Composite gained 0.63% and Nvidia rose 0.72%, while Applied Materials fell 1.52% and fellow equipment maker ASML lost about 1.5%. Thursday’s late slide lends support to our December 22 view that export worries weighed on chips, though prices alone can’t distinguish worries about servicing from fears of fewer machine sales. [4] [7] [8]",
+  "next": "At Monday’s December 28 close, compare Applied Materials and ASML with Nvidia again. If both recover Thursday’s lost ground against Nvidia, I’d put less weight on a lasting penalty for equipment makers. [3] [4] [7] [8]",
+  "review": "From the December 22 close through December 24, SOX gained 0.83% from 9,662.64 and the S&P 500 gained 1.54% from 7,318.07. The 0.71 percentage point gap favors our forecast, but three sessions remain through December 30. [3] [4] [5] [9]",
   "test": {
     "opened": "2026-12-22",
     "due": "2026-12-30",
@@ -23,39 +23,39 @@
   },
   "sources": [
     [
-      "Nvidia · Form 10-Q for the quarter ended October 25, geographic revenue and H200 shipments",
-      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      "GovInfo · S. 6088, December 2026, section 3 on equipment and servicing",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
     ],
     [
-      "Nvidia · November 17 results and fourth-quarter outlook",
-      "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+      "Applied Materials · December 11 Form 10-K, pages 12–13 and 30–31",
+      "https://investor.appliedmaterials.com/static-files/0fc05645-c9dc-4413-91ff-c7c654827cbd#page=30"
     ],
     [
-      "NYSE · December 24 early close and Christmas holiday",
-      "https://www.nyse.com/trade/hours-calendars"
+      "NYSE Group · 2026 holiday calendar and December 24 early close",
+      "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
     ],
     [
-      "S&P Dow Jones Indices · S&P 500 price index, December 24",
-      "https://www.spglobal.com/spdji/en/indices/equity/sp-500/?index=&p="
+      "MarketWatch · December 24 Applied Materials and S&P 500 closes",
+      "https://www.marketwatch.com/data-news/applied-materials-inc-stock-underperforms-thursday-when-compared-to-competitors-116bcc54-fc4ba0e3a9fa"
     ],
     [
-      "Nasdaq via FRED · SOX closes, December 22–24",
+      "Nasdaq via FRED · SOX, December 22–24",
       "https://fred.stlouisfed.org/series/NASDAQSOX"
     ],
     [
-      "Reuters · December 24 market close and chip stocks",
-      "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+      "NBC News via AOL · December 24 interview, 5:38 p.m. UTC",
+      "https://www.aol.com/articles/trump-sign-sweeping-export-controls-173830000.html"
     ],
     [
-      "China Ministry of Commerce · December 25 response to the export bill (Chinese)",
-      "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
+      "TheStreet · December 24 intraday chip index and equipment shares",
+      "https://pro.thestreet.com/market-commentary/sp-500-clears-its-200-day-average-as-two-breadth-records-are-set"
     ],
     [
-      "Reuters · December 15 report on shipments of permitted chips",
-      "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+      "Seoul Economic Daily · December 24 U.S. close and Nvidia, published December 25",
+      "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
     ],
     [
-      "S&P Dow Jones Indices via FRED · December 22 and 23 closes",
+      "S&P Dow Jones Indices via FRED · December 22 baseline",
       "https://fred.stlouisfed.org/series/SP500"
     ]
   ]
