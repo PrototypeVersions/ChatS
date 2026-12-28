@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "session": "2026-12-24",
+  "kind": "weekend",
+  "previous": "2026-12-26",
+  "topic": "rates",
+  "headline": "What could surprise investors in Wednesday’s Fed minutes?",
+  "lead": "A reason to pause in January. On December 24, traders put the chance of a January rate increase at 85%. That leaves much more room for investors to revise their expectations down than up when the Fed releases the record of its December meeting. [1] [2]",
+  "facts": [
+    "On December 9 the Fed voted 12–0 for a quarter-point hike. Nine of 18 officials projected rates half a point higher by year-end 2027, eight projected three quarters of a point higher and one projected a decline. The projections leave the timing open. [3] [4]",
+    "At Thursday’s 1 p.m. ET early close on December 24, the S&P 500 was up 0.71% at 7,430.93. The Philadelphia Semiconductor Index (SOX) fell 0.90% to 9,743.25. Markets were closed Friday for Christmas and will be closed January 1. [5] [6] [7] [8]"
+  ],
+  "reason": "A quarter point is 25 basis points. Suppose January offers two choices, a hike of that size or no change. At an 85% chance of a hike, the expected increase is about 21 basis points. A hike would exceed that by just 4. A pause would fall short by 21. Lower borrowing costs than expected could help stocks, unless weakening sales prompted the pause. [1] [3]",
+  "rival": "There’s still a case for moving quickly. On December 23 we highlighted November’s mild 0.1% monthly rise in the price index for personal consumption expenditures. But prices excluding food and energy still rose 3.4% over a year. The report came after the meeting, so the minutes can’t tell us how officials weighed it. [2] [9]",
+  "next": "Compare January hike odds just before the December 30 release at 2 p.m. ET and an hour later. If the odds barely move while chips lose ground to the S&P 500 in that hour, a shift in January expectations would explain little of the gap. [1] [2]",
+  "review": "From December 22 through December 24, SOX gained 0.83% from 9,662.64 against 1.54% for the S&P 500 from 7,318.07. The 0.71 percentage point gap favors our forecast. Three sessions remain through December 30. [5] [6] [7] [8]",
+  "test": {
+    "opened": "2026-12-22",
+    "due": "2026-12-30",
+    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
+    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "Reuters · December 24 market expectations for January and 2027",
+      "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/"
+    ],
+    [
+      "Federal Reserve · December 30 release of December 8–9 minutes",
+      "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    ],
+    [
+      "Federal Reserve · December 9 decision and vote",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    ],
+    [
+      "Federal Reserve · December 9 rate projections, Figure 2",
+      "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    ],
+    [
+      "NYSE Group · December 24 early close and 2026–27 holidays",
+      "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
+    ],
+    [
+      "AP · December 24 closing levels and changes",
+      "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
+    ],
+    [
+      "Nasdaq via FRED · SOX, December 22–24",
+      "https://fred.stlouisfed.org/series/NASDAQSOX"
+    ],
+    [
+      "S&P Dow Jones Indices via FRED · December 22 and 23 closes",
+      "https://fred.stlouisfed.org/series/SP500"
+    ],
+    [
+      "BEA · November personal income and outlays, released December 23",
+      "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    ]
+  ]
+}
