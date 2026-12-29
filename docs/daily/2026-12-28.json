@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "session": "2026-12-28",
+  "kind": "close",
+  "previous": "2026-12-27",
+  "topic": "chips",
+  "headline": "Did chip equipment makers regain Thursday’s lost ground against Nvidia?",
+  "lead": "ASML did. Applied Materials fell about 36 cents a share short. Both recovered their own losses, but Nvidia rose too. Thursday’s selloff looks less like a lasting penalty for equipment makers. [1] [2] [3]",
+  "facts": [
+    "President Trump said Sunday he would let the bill restricting chip exports to China become law. At Monday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) was up 0.84% at 9,825.07 while the S&P 500 was down 0.16% at 7,418.97. [4] [5] [6] [7]",
+    "Saturday we asked if both would catch up. From the December 23 close through Monday, ASML gained 2.72%, Nvidia 0.74% and Applied 0.62%. Matching Nvidia’s gain would have taken Applied from $302.12 to about $304.35. It closed at $303.99. [1] [2] [3]"
+  ],
+  "reason": "Waiting for a license could delay a repair and the supplier’s payment. The bill would require licenses for certain chip exports upon enactment. Commerce would have 90 days to identify affected equipment and factories and normally 150 days from enactment to issue U.S. rules covering repairs. It could act sooner. [8]",
+  "rival": "Could a general chip rebound explain Monday’s gains? All four equipment makers we checked beat SOX. ASML rose 4.28%, Lam Research 3.8%, KLA 2.3% and Applied 2.17%. Nvidia barely moved and Micron lost 1.8%. Whether the bill’s timing mattered remains unclear. [1] [2] [3] [6] [9]",
+  "next": "Start on December 22 instead, and Nvidia leads with 5.13% against ASML’s 3.86% and Applied’s 1.35%. If both narrow those gaps again by the December 29 close, a one-day bounce looks less likely. [1] [2] [3] [5]",
+  "review": "Since December 22, SOX has gained 1.68% from 9,662.64 and the S&P 500 1.38% from 7,318.07. SOX now leads by 0.30 percentage points, against our forecast. Two sessions remain through December 30. [5] [6] [7]",
+  "test": {
+    "opened": "2026-12-22",
+    "due": "2026-12-30",
+    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
+    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "Stock Analysis · ASML U.S. closing prices, December 22–28",
+      "https://stockanalysis.com/stocks/asml/history/"
+    ],
+    [
+      "Stock Analysis · Applied Materials closing prices, December 22–28",
+      "https://stockanalysis.com/stocks/amat/history/"
+    ],
+    [
+      "Stock Analysis · Nvidia closing prices, December 22–28",
+      "https://stockanalysis.com/stocks/nvda/history/"
+    ],
+    [
+      "Reuters · December 28 close and Sunday’s export bill announcement",
+      "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+    ],
+    [
+      "NYSE Group · 2026 holiday calendar and December 24 early close",
+      "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
+    ],
+    [
+      "Nasdaq · Philadelphia Semiconductor Index history, December 22–28",
+      "https://indexes.nasdaq.com/Index/History/SOX"
+    ],
+    [
+      "Investing.com · S&P 500 closing levels, December 22–28",
+      "https://www.investing.com/indices/us-spx-500-historical-data"
+    ],
+    [
+      "GovInfo · S. 6088 as enrolled December 22, sections 2 and 3(a), (c) and (k)",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    ],
+    [
+      "TheStreet · December 28, 4:43 p.m. ET, equipment makers and memory chips",
+      "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    ]
+  ]
+}
