@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-28",
-  "session": "2026-12-28",
+  "date": "2026-12-29",
+  "session": "2026-12-29",
   "kind": "close",
-  "previous": "2026-12-27",
+  "previous": "2026-12-28",
   "topic": "chips",
-  "headline": "Did chip equipment makers regain Thursday’s lost ground against Nvidia?",
-  "lead": "ASML did. Applied Materials fell about 36 cents a share short. Both recovered their own losses, but Nvidia rose too. Thursday’s selloff looks less like a lasting penalty for equipment makers. [1] [2] [3]",
+  "headline": "Did Tuesday’s chip selloff hit equipment makers especially hard?",
+  "lead": "All four equipment makers we tracked fell more than the typical chip stock. Yet $100 split equally among the four lost about $2.01, against $2.21 for $100 split equally among the other 26 stocks in the chip index. Two unusually steep losses tipped the comparison. [1]",
   "facts": [
-    "President Trump said Sunday he would let the bill restricting chip exports to China become law. At Monday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) was up 0.84% at 9,825.07 while the S&P 500 was down 0.16% at 7,418.97. [4] [5] [6] [7]",
-    "Saturday we asked if both would catch up. From the December 23 close through Monday, ASML gained 2.72%, Nvidia 0.74% and Applied 0.62%. Matching Nvidia’s gain would have taken Applied from $302.12 to about $304.35. It closed at $303.99. [1] [2] [3]"
+    "At Tuesday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) fell 1.94% to 9,634.80. The S&P 500 lost 0.34% to 7,393.40. Only one of the 30 SOX stocks rose. [1] [2] [3] [4]",
+    "Monday we asked whether ASML and Applied Materials would keep closing the gap with Nvidia. Both fell further behind. From the December 22 close through Tuesday, Nvidia gained 3.84%, ASML gained 1.87% and Applied lost 0.64%. [4] [5] [6]"
   ],
-  "reason": "Waiting for a license could delay a repair and the supplier’s payment. The bill would require licenses for certain chip exports upon enactment. Commerce would have 90 days to identify affected equipment and factories and normally 150 days from enactment to issue U.S. rules covering repairs. It could act sooner. [8]",
-  "rival": "Could a general chip rebound explain Monday’s gains? All four equipment makers we checked beat SOX. ASML rose 4.28%, Lam Research 3.8%, KLA 2.3% and Applied 2.17%. Nvidia barely moved and Micron lost 1.8%. Whether the bill’s timing mattered remains unclear. [1] [2] [3] [6] [9]",
-  "next": "Start on December 22 instead, and Nvidia leads with 5.13% against ASML’s 3.86% and Applied’s 1.35%. If both narrow those gaps again by the December 29 close, a one-day bounce looks less likely. [1] [2] [3] [5]",
-  "review": "Since December 22, SOX has gained 1.68% from 9,662.64 and the S&P 500 1.38% from 7,318.07. SOX now leads by 0.30 percentage points, against our forecast. Two sessions remain through December 30. [5] [6] [7]",
+  "reason": "The export bill would require licenses for certain repairs at chip factories in China. Delays could cost equipment makers service revenue. All four showed some weakness, with losses ranging from 1.64% at KLA to 2.53% at Lam Research. The other 26 stocks had a median loss of 1.54%. To find it, sort their returns and average the middle two. [1] [7]",
+  "rival": "A wider retreat from chip stocks fits better. Reuters reported doubts about the payoff from spending on AI. Nvidia lost just 1.23%, but Astera Labs and SiTime each fell more than 5%. Set those two aside and the remaining 24 lost about 1.96% on average. A few big losses can pull down the average without moving the middle much. That leaves little evidence of a separate penalty for equipment makers. [1] [3]",
+  "next": "At the December 30 close, check the same four against the other 26. If all four lag the midpoint again even as SOX rises, the case for a problem specific to equipment makers gets stronger. [1] [8]",
+  "review": "Since December 22, SOX is down 0.29% from 9,662.64 and the S&P 500 is up 1.03% from 7,318.07. Monday’s 0.30 percentage point lead for chips has become a deficit of 1.32 percentage points. That favors our forecast with one session left. [2] [3] [8] [9]",
   "test": {
     "opened": "2026-12-22",
     "due": "2026-12-30",
@@ -23,40 +23,40 @@
   },
   "sources": [
     [
-      "Stock Analysis · ASML U.S. closing prices, December 22–28",
-      "https://stockanalysis.com/stocks/asml/history/"
+      "Investing.com · December 29 closing moves for all 30 SOX stocks",
+      "https://www.investing.com/indices/phlx-semiconductor-components"
     ],
     [
-      "Stock Analysis · Applied Materials closing prices, December 22–28",
-      "https://stockanalysis.com/stocks/amat/history/"
+      "MarketScreener · Nasdaq SOX closes, December 22–29, updated 5:16 p.m. ET",
+      "https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/"
     ],
     [
-      "Stock Analysis · Nvidia closing prices, December 22–28",
+      "Reuters · December 29 U.S. close and investor concerns about AI spending",
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    ],
+    [
+      "Stock Analysis · Nvidia closing prices, December 22–29",
       "https://stockanalysis.com/stocks/nvda/history/"
     ],
     [
-      "Reuters · December 28 close and Sunday’s export bill announcement",
-      "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+      "Stock Analysis · ASML U.S. closing prices, December 22–29",
+      "https://stockanalysis.com/stocks/asml/history/"
+    ],
+    [
+      "Stock Analysis · Applied Materials closing prices, December 22–29",
+      "https://stockanalysis.com/stocks/amat/history/"
+    ],
+    [
+      "GovInfo · Export Controls Modernization Act of 2026, enrolled text, section 3(c)",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
     ],
     [
       "NYSE Group · 2026 holiday calendar and December 24 early close",
       "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
     ],
     [
-      "Nasdaq · Philadelphia Semiconductor Index history, December 22–28",
-      "https://indexes.nasdaq.com/Index/History/SOX"
-    ],
-    [
-      "Investing.com · S&P 500 closing levels, December 22–28",
-      "https://www.investing.com/indices/us-spx-500-historical-data"
-    ],
-    [
-      "GovInfo · S. 6088 as enrolled December 22, sections 2 and 3(a), (c) and (k)",
-      "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
-    ],
-    [
-      "TheStreet · December 28, 4:43 p.m. ET, equipment makers and memory chips",
-      "https://pro.thestreet.com/stock-market-today/2026-12-28"
+      "S&P Dow Jones Indices via FRED · S&P 500 closes on December 22 and 28",
+      "https://fred.stlouisfed.org/series/SP500"
     ]
   ]
 }

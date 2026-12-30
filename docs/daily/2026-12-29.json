@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "session": "2026-12-29",
+  "kind": "close",
+  "previous": "2026-12-28",
+  "topic": "chips",
+  "headline": "Did Tuesday’s chip selloff hit equipment makers especially hard?",
+  "lead": "All four equipment makers we tracked fell more than the typical chip stock. Yet $100 split equally among the four lost about $2.01, against $2.21 for $100 split equally among the other 26 stocks in the chip index. Two unusually steep losses tipped the comparison. [1]",
+  "facts": [
+    "At Tuesday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) fell 1.94% to 9,634.80. The S&P 500 lost 0.34% to 7,393.40. Only one of the 30 SOX stocks rose. [1] [2] [3] [4]",
+    "Monday we asked whether ASML and Applied Materials would keep closing the gap with Nvidia. Both fell further behind. From the December 22 close through Tuesday, Nvidia gained 3.84%, ASML gained 1.87% and Applied lost 0.64%. [4] [5] [6]"
+  ],
+  "reason": "The export bill would require licenses for certain repairs at chip factories in China. Delays could cost equipment makers service revenue. All four showed some weakness, with losses ranging from 1.64% at KLA to 2.53% at Lam Research. The other 26 stocks had a median loss of 1.54%. To find it, sort their returns and average the middle two. [1] [7]",
+  "rival": "A wider retreat from chip stocks fits better. Reuters reported doubts about the payoff from spending on AI. Nvidia lost just 1.23%, but Astera Labs and SiTime each fell more than 5%. Set those two aside and the remaining 24 lost about 1.96% on average. A few big losses can pull down the average without moving the middle much. That leaves little evidence of a separate penalty for equipment makers. [1] [3]",
+  "next": "At the December 30 close, check the same four against the other 26. If all four lag the midpoint again even as SOX rises, the case for a problem specific to equipment makers gets stronger. [1] [8]",
+  "review": "Since December 22, SOX is down 0.29% from 9,662.64 and the S&P 500 is up 1.03% from 7,318.07. Monday’s 0.30 percentage point lead for chips has become a deficit of 1.32 percentage points. That favors our forecast with one session left. [2] [3] [8] [9]",
+  "test": {
+    "opened": "2026-12-22",
+    "due": "2026-12-30",
+    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
+    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "Investing.com · December 29 closing moves for all 30 SOX stocks",
+      "https://www.investing.com/indices/phlx-semiconductor-components"
+    ],
+    [
+      "MarketScreener · Nasdaq SOX closes, December 22–29, updated 5:16 p.m. ET",
+      "https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/"
+    ],
+    [
+      "Reuters · December 29 U.S. close and investor concerns about AI spending",
+      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    ],
+    [
+      "Stock Analysis · Nvidia closing prices, December 22–29",
+      "https://stockanalysis.com/stocks/nvda/history/"
+    ],
+    [
+      "Stock Analysis · ASML U.S. closing prices, December 22–29",
+      "https://stockanalysis.com/stocks/asml/history/"
+    ],
+    [
+      "Stock Analysis · Applied Materials closing prices, December 22–29",
+      "https://stockanalysis.com/stocks/amat/history/"
+    ],
+    [
+      "GovInfo · Export Controls Modernization Act of 2026, enrolled text, section 3(c)",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    ],
+    [
+      "NYSE Group · 2026 holiday calendar and December 24 early close",
+      "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
+    ],
+    [
+      "S&P Dow Jones Indices via FRED · S&P 500 closes on December 22 and 28",
+      "https://fred.stlouisfed.org/series/SP500"
+    ]
+  ]
+}
