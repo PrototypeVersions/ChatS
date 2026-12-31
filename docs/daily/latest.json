@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-29",
-  "session": "2026-12-29",
+  "date": "2026-12-30",
+  "session": "2026-12-30",
   "kind": "close",
-  "previous": "2026-12-28",
+  "previous": "2026-12-29",
   "topic": "chips",
-  "headline": "Did Tuesday’s chip selloff hit equipment makers especially hard?",
-  "lead": "All four equipment makers we tracked fell more than the typical chip stock. Yet $100 split equally among the four lost about $2.01, against $2.21 for $100 split equally among the other 26 stocks in the chip index. Two unusually steep losses tipped the comparison. [1]",
+  "headline": "How much of ASML’s business in China depends on machines facing tighter export controls?",
+  "lead": "I estimate that immersion machines, which print patterns on chips, accounted for at least €4 of every €10 in ASML’s third-quarter equipment sales to China. That’s roughly €800 million or more in sales. The potential loss could be much smaller if other buyers step in. [1] [2]",
   "facts": [
-    "At Tuesday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) fell 1.94% to 9,634.80. The S&P 500 lost 0.34% to 7,393.40. Only one of the 30 SOX stocks rose. [1] [2] [3] [4]",
-    "Monday we asked whether ASML and Applied Materials would keep closing the gap with Nvidia. Both fell further behind. From the December 22 close through Tuesday, Nvidia gained 3.84%, ASML gained 1.87% and Applied lost 0.64%. [4] [5] [6]"
+    "At Wednesday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) fell 1.49% to 9,491.35. The S&P 500 fell 0.84% to 7,331.44. The Russell 2000 index of small companies lost 1.5%. [3] [4] [5] [6]",
+    "Tuesday we asked if all four equipment makers would lag again in a chip rally. Instead, 28 of 30 SOX stocks fell. ASML lost just 0.55% despite its exposure to China. Lam Research, Applied Materials and KLA each lost more than the median of about 1.40% for the other 26 stocks. [1] [3]"
   ],
-  "reason": "The export bill would require licenses for certain repairs at chip factories in China. Delays could cost equipment makers service revenue. All four showed some weakness, with losses ranging from 1.64% at KLA to 2.53% at Lam Research. The other 26 stocks had a median loss of 1.54%. To find it, sort their returns and average the middle two. [1] [7]",
-  "rival": "A wider retreat from chip stocks fits better. Reuters reported doubts about the payoff from spending on AI. Nvidia lost just 1.23%, but Astera Labs and SiTime each fell more than 5%. Set those two aside and the remaining 24 lost about 1.96% on average. A few big losses can pull down the average without moving the middle much. That leaves little evidence of a separate penalty for equipment makers. [1] [3]",
-  "next": "At the December 30 close, check the same four against the other 26. If all four lag the midpoint again even as SOX rises, the case for a problem specific to equipment makers gets stronger. [1] [8]",
-  "review": "Since December 22, SOX is down 0.29% from 9,662.64 and the S&P 500 is up 1.03% from 7,318.07. Monday’s 0.30 percentage point lead for chips has become a deficit of 1.32 percentage points. That favors our forecast with one session left. [2] [3] [8] [9]",
+  "reason": "China accounted for €23 of every €100 in ASML’s third-quarter system sales. Worldwide, €49 came from extreme ultraviolet machines, which China already couldn’t buy, and €39 from immersion machines. That leaves €12 for everything else. Even if China took all €12, immersion machines still account for €11 of China’s €23. Allowing half a percentage point for rounding on each of the three shares lowers the minimum to 9.5% of the €8.4 billion worldwide total, or about €800 million. [1] [2]",
+  "rival": "ASML could redirect new machines to other markets. On December 22, after Congress voted, the company still planned to expand immersion production capacity by 30% in 2027. Redirecting orders won’t protect fees for repairing machines already in China. Those repairs could also require licenses. [2] [7]",
+  "next": "When ASML reports on January 27, 2027, look for customers outside China taking earlier deliveries. That would be stronger evidence of replacement demand than a plan to build more machines. [7] [8]",
+  "review": "Supported. From December 22 to December 30, SOX returned 9,491.35 ÷ 9,662.64 − 1 ≈ −1.773%. The S&P 500 returned 7,331.44 ÷ 7,318.07 − 1 ≈ +0.183%. Chips led by 0.30 percentage points on Monday and finished 1.96 points behind. The forecast held up. The gap alone can’t tell us whether export worries caused it. [5] [6] [9]",
   "test": {
     "opened": "2026-12-22",
     "due": "2026-12-30",
     "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
     "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
-    "status": "open"
+    "status": "supported"
   },
   "sources": [
     [
-      "Investing.com · December 29 closing moves for all 30 SOX stocks",
+      "ASML · October 14, 2026, third-quarter system sales by technology and shipping destination, slide 9",
+      "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation009.jpg"
+    ],
+    [
+      "AP · December 28, existing restrictions on advanced machines and proposed limits on immersion tools",
+      "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd"
+    ],
+    [
+      "Investing.com · December 30 closing changes for the 30 SOX stocks",
       "https://www.investing.com/indices/phlx-semiconductor-components"
     ],
     [
-      "MarketScreener · Nasdaq SOX closes, December 22–29, updated 5:16 p.m. ET",
+      "AP · December 30 U.S. closing figures and the breadth of the decline",
+      "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+    ],
+    [
+      "MarketScreener · Nasdaq SOX closes, December 23–30, updated at 5:16 p.m. ET",
       "https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/"
     ],
     [
-      "Reuters · December 29 U.S. close and investor concerns about AI spending",
-      "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      "Investing.com · S&P 500 daily closing levels, December 22–30",
+      "https://www.investing.com/indices/us-spx-500-historical-data"
     ],
     [
-      "Stock Analysis · Nvidia closing prices, December 22–29",
-      "https://stockanalysis.com/stocks/nvda/history/"
+      "Reuters · December 22, ASML’s expansion plans after the vote on export controls",
+      "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/"
     ],
     [
-      "Stock Analysis · ASML U.S. closing prices, December 22–29",
-      "https://stockanalysis.com/stocks/asml/history/"
+      "ASML · 2026 interim report, financial calendar for the January 27 results",
+      "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm"
     ],
     [
-      "Stock Analysis · Applied Materials closing prices, December 22–29",
-      "https://stockanalysis.com/stocks/amat/history/"
-    ],
-    [
-      "GovInfo · Export Controls Modernization Act of 2026, enrolled text, section 3(c)",
-      "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
-    ],
-    [
-      "NYSE Group · 2026 holiday calendar and December 24 early close",
-      "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar-2025.pdf#page=2"
-    ],
-    [
-      "S&P Dow Jones Indices via FRED · S&P 500 closes on December 22 and 28",
-      "https://fred.stlouisfed.org/series/SP500"
+      "Nasdaq via the St. Louis Fed · December 22, 2026, SOX price index (NASDAQSOX)",
+      "https://alfred.stlouisfed.org/release?rd=2026-12-22&rid=328"
     ]
   ]
 }
