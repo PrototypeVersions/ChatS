@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-30",
-  "session": "2026-12-30",
+  "date": "2026-12-31",
+  "session": "2026-12-31",
   "kind": "close",
-  "previous": "2026-12-29",
-  "topic": "chips",
-  "headline": "How much of ASML’s business in China depends on machines facing tighter export controls?",
-  "lead": "I estimate that immersion machines, which print patterns on chips, accounted for at least €4 of every €10 in ASML’s third-quarter equipment sales to China. That’s roughly €800 million or more in sales. The potential loss could be much smaller if other buyers step in. [1] [2]",
+  "previous": "2026-12-30",
+  "topic": "rates",
+  "headline": "Oil jumped 7%. How much of the rise in Treasury yields was compensation for inflation?",
+  "lead": "About a quarter. The other three quarters came from a higher return above inflation. That makes distant profits less valuable today, even if they keep pace with rising prices. [1] [2] [3]",
   "facts": [
-    "At Wednesday’s 4 p.m. ET close, the Philadelphia Semiconductor Index (SOX) fell 1.49% to 9,491.35. The S&P 500 fell 0.84% to 7,331.44. The Russell 2000 index of small companies lost 1.5%. [3] [4] [5] [6]",
-    "Tuesday we asked if all four equipment makers would lag again in a chip rally. Instead, 28 of 30 SOX stocks fell. ASML lost just 0.55% despite its exposure to China. Lam Research, Applied Materials and KLA each lost more than the median of about 1.40% for the other 26 stocks. [1] [3]"
+    "At the 4 p.m. ET close, the S&P 500 fell 0.9% to 7,265.61. About 88% of its stocks fell. Brent crude settled 7.1% higher at $90.33 a barrel. [3] [4]",
+    "Treasury published its figures at 2:38 p.m. ET, after the bond market’s recommended early close. From Wednesday to Thursday, the 10-year yield rose from 5.06% to 5.21%. The inflation-protected yield, also called the real yield, rose from 2.90% to 3.01%. [1] [2] [5]"
   ],
-  "reason": "China accounted for €23 of every €100 in ASML’s third-quarter system sales. Worldwide, €49 came from extreme ultraviolet machines, which China already couldn’t buy, and €39 from immersion machines. That leaves €12 for everything else. Even if China took all €12, immersion machines still account for €11 of China’s €23. Allowing half a percentage point for rounding on each of the three shares lowers the minimum to 9.5% of the €8.4 billion worldwide total, or about €800 million. [1] [2]",
-  "rival": "ASML could redirect new machines to other markets. On December 22, after Congress voted, the company still planned to expand immersion production capacity by 30% in 2027. Redirecting orders won’t protect fees for repairing machines already in China. Those repairs could also require licenses. [2] [7]",
-  "next": "When ASML reports on January 27, 2027, look for customers outside China taking earlier deliveries. That would be stronger evidence of replacement demand than a plan to build more machines. [7] [8]",
-  "review": "Supported. From December 22 to December 30, SOX returned 9,491.35 ÷ 9,662.64 − 1 ≈ −1.773%. The S&P 500 returned 7,331.44 ÷ 7,318.07 − 1 ≈ +0.183%. Chips led by 0.30 percentage points on Monday and finished 1.96 points behind. The forecast held up. The gap alone can’t tell us whether export worries caused it. [5] [6] [9]",
+  "reason": "The gap between the yields widened from 2.16% to 2.20%, a rise of 0.04 percentage points versus 0.15 for the ordinary yield. It reflects both expected inflation and the price of uncertainty. Imagine receiving $100 in today’s purchasing power in ten years. Using the two real yields as annual discount rates, its value today fell from $75.14 to $74.34. [1] [2] [6]",
+  "rival": "Oil could still explain both moves. If the Fed raises rates to contain inflation, real yields can rise while the gap barely changes. By early afternoon, futures pointed to January and March hikes. That’s why I expect much of the rise to last, though holiday trading may have exaggerated it. [5] [7]",
+  "next": "December’s jobs report arrives January 8 at 8:30 a.m. ET. Weak hiring could reduce pressure on the Fed to raise rates. [8]",
+  "review": "The December 22 forecast held. Chip shares trailed the S&P 500 by 1.96 percentage points through December 30. Today’s widespread losses make chips alone a poor explanation for the latest decline. [3] [9]",
   "test": {
-    "opened": "2026-12-22",
-    "due": "2026-12-30",
-    "claim": "Chip shares will continue to lag the broad US market over the next five trading sessions.",
-    "rule": "Compare SOX and S&P 500 price returns from the December 22, 2026 regular close through the December 30 regular close. For each, divide the final close by the starting close and subtract one. Supported only if SOX returns less than the S&P 500. A tie or better contradicts the prediction. Use unrounded index levels, not ETFs.",
-    "status": "supported"
+    "opened": "2026-12-31",
+    "due": "2027-01-08",
+    "claim": "The 10-year real Treasury yield will retain more than half of its December 31 increase after the first five trading sessions of 2027.",
+    "rule": "Use the U.S. Treasury’s Daily Treasury Par Real Yield Curve Rates, 10 YR column. Supported if the January 8, 2027 yield exceeds 2.955%, the midpoint between December 30 (2.90%) and December 31 (3.01%). A tie or lower contradicts the prediction.",
+    "status": "open"
   },
   "sources": [
     [
-      "ASML · October 14, 2026, third-quarter system sales by technology and shipping destination, slide 9",
-      "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation009.jpg"
+      "U.S. Treasury · December 30–31, 2026, daily par yields, 10 YR column",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
     ],
     [
-      "AP · December 28, existing restrictions on advanced machines and proposed limits on immersion tools",
-      "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd"
+      "U.S. Treasury · December 30–31, 2026, daily par real yields, 10 YR column",
+      "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve"
     ],
     [
-      "Investing.com · December 30 closing changes for the 30 SOX stocks",
-      "https://www.investing.com/indices/phlx-semiconductor-components"
+      "AP · December 31, U.S. closing levels, share of stocks declining and Brent settlement",
+      "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
     ],
     [
-      "AP · December 30 U.S. closing figures and the breadth of the decline",
-      "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4"
+      "NYSE Group · 2026 and 2027 holidays and early closes",
+      "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
     ],
     [
-      "MarketScreener · Nasdaq SOX closes, December 23–30, updated at 5:16 p.m. ET",
-      "https://ca.marketscreener.com/quote/index/PHLX-SEMICONDUCTOR-5333609/quotes/"
+      "SIFMA · December 11 notice recommending a 2 p.m. ET bond market close on December 31",
+      "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
     ],
     [
-      "Investing.com · S&P 500 daily closing levels, December 22–30",
-      "https://www.investing.com/indices/us-spx-500-historical-data"
+      "Federal Reserve · What the gap between ordinary and inflation-protected yields measures",
+      "https://www.federalreserve.gov/data/tips-yield-curve-and-inflation-compensation.htm"
     ],
     [
-      "Reuters · December 22, ASML’s expansion plans after the vote on export controls",
-      "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/"
+      "Reuters · December 31, 1:23 p.m. ET, Fed rate futures as oil prices rose",
+      "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
     ],
     [
-      "ASML · 2026 interim report, financial calendar for the January 27 results",
-      "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm"
+      "Bureau of Labor Statistics · January 2027 release calendar",
+      "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     ],
     [
-      "Nasdaq via the St. Louis Fed · December 22, 2026, SOX price index (NASDAQSOX)",
-      "https://alfred.stlouisfed.org/release?rd=2026-12-22&rid=328"
+      "The Market Letter · December 30, chip forecast verdict and index calculations",
+      "https://github.com/PrototypeVersions/ChatS/blob/main/docs/daily/2026-12-30.json"
     ]
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "session": "2026-12-31",
+  "kind": "close",
+  "previous": "2026-12-30",
+  "topic": "rates",
+  "headline": "Oil jumped 7%. How much of the rise in Treasury yields was compensation for inflation?",
+  "lead": "About a quarter. The other three quarters came from a higher return above inflation. That makes distant profits less valuable today, even if they keep pace with rising prices. [1] [2] [3]",
+  "facts": [
+    "At the 4 p.m. ET close, the S&P 500 fell 0.9% to 7,265.61. About 88% of its stocks fell. Brent crude settled 7.1% higher at $90.33 a barrel. [3] [4]",
+    "Treasury published its figures at 2:38 p.m. ET, after the bond market’s recommended early close. From Wednesday to Thursday, the 10-year yield rose from 5.06% to 5.21%. The inflation-protected yield, also called the real yield, rose from 2.90% to 3.01%. [1] [2] [5]"
+  ],
+  "reason": "The gap between the yields widened from 2.16% to 2.20%, a rise of 0.04 percentage points versus 0.15 for the ordinary yield. It reflects both expected inflation and the price of uncertainty. Imagine receiving $100 in today’s purchasing power in ten years. Using the two real yields as annual discount rates, its value today fell from $75.14 to $74.34. [1] [2] [6]",
+  "rival": "Oil could still explain both moves. If the Fed raises rates to contain inflation, real yields can rise while the gap barely changes. By early afternoon, futures pointed to January and March hikes. That’s why I expect much of the rise to last, though holiday trading may have exaggerated it. [5] [7]",
+  "next": "December’s jobs report arrives January 8 at 8:30 a.m. ET. Weak hiring could reduce pressure on the Fed to raise rates. [8]",
+  "review": "The December 22 forecast held. Chip shares trailed the S&P 500 by 1.96 percentage points through December 30. Today’s widespread losses make chips alone a poor explanation for the latest decline. [3] [9]",
+  "test": {
+    "opened": "2026-12-31",
+    "due": "2027-01-08",
+    "claim": "The 10-year real Treasury yield will retain more than half of its December 31 increase after the first five trading sessions of 2027.",
+    "rule": "Use the U.S. Treasury’s Daily Treasury Par Real Yield Curve Rates, 10 YR column. Supported if the January 8, 2027 yield exceeds 2.955%, the midpoint between December 30 (2.90%) and December 31 (3.01%). A tie or lower contradicts the prediction.",
+    "status": "open"
+  },
+  "sources": [
+    [
+      "U.S. Treasury · December 30–31, 2026, daily par yields, 10 YR column",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?data=yield&page=0"
+    ],
+    [
+      "U.S. Treasury · December 30–31, 2026, daily par real yields, 10 YR column",
+      "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve"
+    ],
+    [
+      "AP · December 31, U.S. closing levels, share of stocks declining and Brent settlement",
+      "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+    ],
+    [
+      "NYSE Group · 2026 and 2027 holidays and early closes",
+      "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+    ],
+    [
+      "SIFMA · December 11 notice recommending a 2 p.m. ET bond market close on December 31",
+      "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+    ],
+    [
+      "Federal Reserve · What the gap between ordinary and inflation-protected yields measures",
+      "https://www.federalreserve.gov/data/tips-yield-curve-and-inflation-compensation.htm"
+    ],
+    [
+      "Reuters · December 31, 1:23 p.m. ET, Fed rate futures as oil prices rose",
+      "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
+    ],
+    [
+      "Bureau of Labor Statistics · January 2027 release calendar",
+      "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    ],
+    [
+      "The Market Letter · December 30, chip forecast verdict and index calculations",
+      "https://github.com/PrototypeVersions/ChatS/blob/main/docs/daily/2026-12-30.json"
+    ]
+  ]
+}
